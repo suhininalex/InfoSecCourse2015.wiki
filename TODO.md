@@ -1,1 +1,4 @@
-Welcome to the InfoSecCourse2015 wiki!
+1. Объеденить nmap и metasploit
+2. Обновить цель работы SSL
+3. Поправить DHE и конкурс
+
